@@ -9,3 +9,4 @@
 - Do not monkey-patch Tasks internals or manipulate its dialog. Use public integration points only.
 - Run npm ci and npm run check for a fresh checkout. Report automated checks separately from live desktop/mobile testing.
 - Initial deployment is authorized only to C:/Users/mj/Obsidian/Test via ignored .env.local. Preserve settings, activation and workspace state; copy only the three build artifacts. Do not publish a release without authorization.
+- Name agent branches `<agent>/<topic>`, for example `claude/save-backup`: two to four English words in kebab-case that say what the work is about. Rename generated names such as `claude/project-thread-x7k2p9` before the first push.
